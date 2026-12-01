@@ -5,88 +5,122 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YasRemote - Gizlilik Politikası / Privacy Policy</title>
     <style>
+        :root {
+            --bg: #0b0f19;
+            --card: #131a2a;
+            --accent: #00e5ff;
+            --text: #e2e8f0;
+            --muted: #94a3b8;
+            --border: #232f49;
+        }
+        * { box-sizing: border-box; }
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            line-height: 1.6;
-            color: #1f2937;
-            background-color: #f9fafb;
             margin: 0;
-            padding: 20px;
+            padding: 24px 16px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
         }
         .container {
-            max-width: 850px;
+            max-width: 860px;
             margin: 0 auto;
-            background: #ffffff;
-            padding: 32px;
-            border-radius: 12px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px 28px;
         }
-        h1 { color: #111827; font-size: 26px; border-bottom: 2px solid #e5e7eb; padding-bottom: 12px; }
-        h2 { color: #2563eb; font-size: 19px; margin-top: 26px; }
-        p, li { font-size: 15px; color: #374151; }
-        .lang-divider { margin: 45px 0; border-top: 3px dashed #d1d5db; }
-        .meta { font-size: 14px; color: #6b7280; margin-bottom: 20px; }
-        a { color: #2563eb; text-decoration: none; }
+        h1 {
+            color: var(--accent);
+            font-size: 1.75rem;
+            margin-top: 0;
+            margin-bottom: 6px;
+        }
+        h2 {
+            color: #ffffff;
+            font-size: 1.2rem;
+            margin-top: 28px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+        p, li {
+            color: var(--text);
+            font-size: 0.96rem;
+        }
+        .meta {
+            color: var(--muted);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+        }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
+        .divider {
+            margin: 40px 0;
+            border: 0;
+            border-top: 2px dashed var(--border);
+        }
     </style>
 </head>
 <body>
-<div class="container">
-    <h1>YasRemote - Gizlilik Politikası</h1>
-    <p class="meta"><strong>Yürürlük Tarihi / Son Güncelleme:</strong> 30 Kasım 2026<br>
-    <strong>Geliştirici:</strong> YasSoft (Fatih Sungur) | <strong>İletişim:</strong> <a href="mailto:yasposapp@gmail.com">yasposapp@gmail.com</a></p>
+    <div class="container">
+        <!-- TÜRKÇE BÖLÜM -->
+        <h1>Gizlilik Politikası — YasRemote</h1>
+        <p class="meta">Son Güncelleme: 1 Aralık 2026 • Geliştirici: YasSoft • Paket: com.fatih.universalremote</p>
 
-    <p><strong>YasSoft</strong> tarafından geliştirilen <strong>YasRemote</strong> ("Uygulama"), kullanıcı gizliliğine büyük önem verir. Bu Gizlilik Politikası, uygulamamızı kullandığınızda cihaz izinlerinin ve verilerin nasıl işlendiğini açıklar.</p>
+        <p><strong>YasSoft</strong> tarafından geliştirilen <strong>YasRemote</strong> mobil uygulaması, kullanıcı gizliliğine saygı duyar. Bu Gizlilik Politikası, uygulamayı kullandığınızda hangi bilgilerin işlendiğini ve cihaz izinlerinin ne amaçla kullanıldığını açıklar.</p>
 
-    <h2>1. Toplanan Veriler ve Cihaz İzinleri</h2>
-    <p>YasRemote, doğrudan adınız, soyadınız, telefon numaranız veya e-posta adresiniz gibi kişisel kimlik bilgilerinizi kendi sunucularında <strong>toplamaz, saklamaz ve satmaz</strong>. Uygulamanın temel işlevlerini yerine getirebilmesi için aşağıdaki izinler kullanılır:</p>
-    <ul>
-        <li><strong>Mikrofon İzni (RECORD_AUDIO - Sesli Komut):</strong> Yalnızca siz uygulama içindeki "Bas-Konuş Sesli Komut" tuşuna bastığınızda televizyonunuza sesli komut göndermek için kullanılır. Ses verileriniz tarafımızca kaydedilmez, depolanmaz veya üçüncü taraflarla paylaşılmaz.</li>
-        <li><strong>Yerel Ağ ve Wi-Fi Erişimi (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE):</strong> Aynı Wi-Fi ağındaki Akıllı TV'leri (Samsung Tizen, LG webOS, Android TV, Roku vb.) bulmak ve kumanda komutlarını yerel ağ üzerinden iletmek için kullanılır. Eşleşme anahtarları (token) yalnızca kendi telefonunuzun yerel hafızasında tutulur.</li>
-        <li><strong>Kızılötesi (TRANSMIT_IR) ve Titreşim (VIBRATE):</strong> Telefonunuzun kızılötesi vericisiyle TV kontrolü sağlamak ve tuş basımlarında dokunsal geri bildirim vermek için kullanılır.</li>
-    </ul>
+        <h2>1. Kişisel Verilerin Toplanması ve Saklanması</h2>
+        <p>YasRemote; ad, soyad, telefon numarası, adres, e-posta, konum, kamera veya mikrofon/ses kaydı gibi hiçbir kişisel veriyi <strong>toplamaz, kaydetmez ve geliştirici sunucularına göndermez</strong>.</p>
+        <p>Seçtiğiniz televizyon markası, son bağlanılan yerel TV IP adresi ve televizyon eşleşme anahtarı (token) yalnızca kumandanın tekrar hızlı bağlanabilmesi amacıyla <strong>yalnızca kendi telefonunuzun yerel hafızasında (SharedPreferences)</strong> tutulur.</p>
 
-    <h2>2. Üçüncü Taraf Hizmetler ve Reklamlar (Google AdMob)</h2>
-    <p>Uygulamamız, ücretsiz hizmet sunabilmek amacıyla <strong>Google AdMob</strong> reklam ağını kullanır. Google AdMob; reklam gösterimi, reklam performansı ölçümü ve sahtekarlığı önleme amacıyla cihazınızın <strong>Reklam Kimliği (Advertising ID)</strong>, yaklaşık konum (IP tabanlı), cihaz modeli ve uygulama etkileşim verilerini otomatik olarak toplayabilir.</p>
-    <p>Google'ın verileri nasıl işlediği hakkında detaylı bilgi için: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></p>
-    <p>Kişiselleştirilmiş reklamları cihazınızın <em>Ayarlar > Google > Reklamlar</em> menüsünden dilediğiniz zaman sıfırlayabilir veya kapatabilirsiniz.</p>
+        <h2>2. Kullanılan Cihaz İzinleri ve Amaçları</h2>
+        <ul>
+            <li><strong>Kızılötesi İletimi (TRANSMIT_IR):</strong> Telefonunuzda dahili Kızılötesi (IR Blaster) donanımı bulunuyorsa televizyonunuza kumanda sinyali göndermek için kullanılır.</li>
+            <li><strong>Yerel Ağ ve Wi-Fi İzinleri (INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE):</strong> Aynı yerel Wi-Fi ağındaki Smart TV cihazlarını (Samsung Tizen, LG webOS, Android TV, Roku vb.) keşfetmek, yerel ağ üzerinden kumanda komutlarını iletmek ve reklam içeriklerini yüklemek için kullanılır.</li>
+            <li><strong>Titreşim (VIBRATE):</strong> Kumanda tuşlarına basıldığında dokunsal geri bildirim sağlamak için kullanılır.</li>
+            <li><strong>Reklam Kimliği (com.google.android.gms.permission.AD_ID):</strong> Google AdMob tarafından reklam gösterimi, sıklık sınırı ve dolandırıcılık önleme amacıyla kullanılır.</li>
+        </ul>
 
-    <h2>3. Veri Güvenliği ve Saklama</h2>
-    <p>TV eşleşme bilgileri ve kumanda tercihleri yalnızca cihazınızın yerel depolama alanında (SharedPreferences) saklanır. Uygulamayı cihazınızdan sildiğinizde tüm yerel veriler kalıcı olarak silinir. Üçüncü taraf reklam servisleri (AdMob) tüm veri iletimini HTTPS/TLS şifrelemesi ile gerçekleştirir.</p>
+        <h2>3. Üçüncü Taraf Hizmetler (Google AdMob)</h2>
+        <p>Uygulamamız ücretsiz sunulmakta olup gelir elde etmek için <strong>Google AdMob</strong> reklam hizmetini kullanır. Google AdMob; reklam sunumu, reklam performansı ölçümü ve güvenlik amacıyla cihaz reklam kimliği (Advertising ID), yaklaşık ağ/IP bilgisi ve uygulama etkileşim/çökme verilerini kendi gizlilik politikası kapsamında işleyebilir.</p>
+        <p>Google'ın verileri nasıl kullandığı hakkında detaylı bilgi için: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></p>
 
-    <h2>4. Çocukların Gizliliği</h2>
-    <p>YasRemote, 13 yaşın altındaki çocuklara yönelik tasarlanmamıştır ve çocuklardan bilerek kişisel veri toplamaz.</p>
+        <h2>4. Çocukların Gizliliği</h2>
+        <p>Uygulamamız 13 yaşın altındaki çocuklardan bilerek herhangi bir kişisel bilgi toplamaz.</p>
 
-    <h2>5. İletişim</h2>
-    <p>Bu gizlilik politikası veya uygulama ile ilgili her türlü sorunuz için bizimle <a href="mailto:yasposapp@gmail.com">yasposapp@gmail.com</a> adresinden iletişime geçebilirsiniz.</p>
+        <h2>5. Veri Kontrolü ve Silme</h2>
+        <p>Cihazınızda yerel olarak tutulan tüm TV eşleşme kayıtlarını Android Ayarlar > Uygulamalar > YasRemote > Depolama > <strong>Verileri Temizle</strong> adımından veya uygulamayı cihazınızdan kaldırarak anında silebilirsiniz. Reklam kimliği tercihlerinizi Android Ayarlar > Google > Reklamlar menüsünden sıfırlayabilir veya silebilirsiniz.</p>
 
-    <div class="lang-divider"></div>
+        <h2>6. İletişim</h2>
+        <p>Gizlilik politikamızla ilgili her türlü soru için bizimle iletişime geçebilirsiniz:<br>
+        E-posta: <a href="mailto:yasposapp@gmail.com">yasposapp@gmail.com</a></p>
 
-    <h1>YasRemote - Privacy Policy (English)</h1>
-    <p class="meta"><strong>Effective Date:</strong> November 30, 2026<br>
-    <strong>Developer:</strong> YasSoft (Fatih Sungur) | <strong>Contact:</strong> <a href="mailto:yasposapp@gmail.com">yasposapp@gmail.com</a></p>
+        <hr class="divider">
 
-    <p><strong>YasSoft</strong> built the <strong>YasRemote</strong> app as an Ad-Supported utility application. This page informs users regarding our policies with the collection, use, and disclosure of information.</p>
+        <!-- ENGLISH SECTION FOR GOOGLE PLAY GLOBAL REVIEWERS -->
+        <h1>Privacy Policy — YasRemote</h1>
+        <p class="meta">Last Updated: December 1, 2026 • Developer: YasSoft • Package: com.fatih.universalremote</p>
 
-    <h2>1. Permissions & Data Processing</h2>
-    <p>YasRemote does <strong>not</strong> collect, store, or sell personally identifiable information (such as name, email, or phone number) on developer-owned servers. Required permissions are strictly used for core remote control functionality:</p>
-    <ul>
-        <li><strong>Microphone (RECORD_AUDIO):</strong> Used solely when the user actively presses the voice command button to convert speech into TV remote commands. Audio is processed transiently and is never recorded or stored by us.</li>
-        <li><strong>Local Network & Wi-Fi (INTERNET, WIFI_STATE):</strong> Used to discover Smart TVs on the same Wi-Fi network and send remote control commands locally. Pairing tokens are stored exclusively on the user's device.</li>
-        <li><strong>Infrared (TRANSMIT_IR) & Haptic Feedback (VIBRATE):</strong> Used to emit IR remote signals and provide button press vibration.</li>
-    </ul>
+        <p><strong>YasRemote</strong>, developed by <strong>YasSoft</strong>, respects your privacy. This Privacy Policy explains how device permissions and data are handled when you use our application.</p>
 
-    <h2>2. Third-Party Services & Advertising (Google AdMob)</h2>
-    <p>The app uses <strong>Google AdMob</strong> to display advertisements (including banner, interstitial, app-open, and optional rewarded ads). AdMob may collect and use the device's Advertising ID, coarse IP-based location, diagnostics, and ad interaction data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. All data transmitted by Google Mobile Ads SDK is encrypted in transit via HTTPS.</p>
+        <h2>1. Data Collection & Local Storage</h2>
+        <p>YasRemote <strong>does not collect, store, or transmit</strong> any personally identifiable information (such as name, email, location, camera, or microphone/voice audio) to any developer servers. Your selected TV brand, local TV IP address, and TV pairing token are stored strictly locally on your device so you do not need to re-pair every time.</p>
 
-    <h2>3. Data Retention & Deletion</h2>
-    <p>All TV pairing settings are stored locally on your device. Uninstalling the application immediately removes all locally stored app data. Users can reset or delete their Google Advertising ID at any time in Android System Settings.</p>
+        <h2>2. Permissions Used</h2>
+        <ul>
+            <li><strong>TRANSMIT_IR:</strong> Used solely to send infrared remote signals to compatible TVs on devices equipped with an IR blaster.</li>
+            <li><strong>INTERNET, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_WIFI_MULTICAST_STATE:</strong> Used to discover and control Smart TVs over your local Wi-Fi network (SSDP/WebSocket/HTTP) and to load advertisements.</li>
+            <li><strong>VIBRATE:</strong> Used for haptic feedback on remote button presses.</li>
+            <li><strong>AD_ID:</strong> Used by Google AdMob to serve ads, apply frequency capping, and prevent fraud.</li>
+        </ul>
 
-    <h2>4. Children's Privacy</h2>
-    <p>This application does not target anyone under the age of 13 and does not knowingly collect personal information from children.</p>
+        <h2>3. Third-Party Services (Google AdMob)</h2>
+        <p>This app uses <strong>Google AdMob</strong> to display advertisements. AdMob may collect and process your device's Advertising ID, coarse IP-based diagnostics, and ad interaction data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-    <h2>5. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:yasposapp@gmail.com">yasposapp@gmail.com</a>.</p>
-</div>
+        <h2>4. Contact Us</h2>
+        <p>If you have any questions regarding this Privacy Policy, please contact us at: <a href="mailto:yasposapp@gmail.com">yasposapp@gmail.com</a></p>
+    </div>
 </body>
 </html>
